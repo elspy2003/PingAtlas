@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=PingAtlas
+Name[zh_CN]=PingAtlas 网络监视
+Comment=持续 Ping 监控与统计
+Exec=/opt/pingatlas/run.py
+Icon=/opt/pingatlas/assets/pingatlas.png
+Terminal=false
+StartupNotify=true
+Categories=Network;Utility;

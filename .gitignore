@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+build-py/
+dist/
+.venv/
+.venv-pack/
+*.log
+.DS_Store
+Thumbs.db
